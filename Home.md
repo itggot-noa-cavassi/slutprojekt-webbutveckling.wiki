@@ -10,7 +10,7 @@
 
 ## Vad ska du göra nästa gång?
 
-* Nästa gång ska jag fortsätta på min webbsida och försöka göra klart min layout till Stasis.
+* Nästa gång ska jag fortsätta att koda på min webbsida och försöka göra klart min layout till Stasis.
 
 # 2018-20-04
 
