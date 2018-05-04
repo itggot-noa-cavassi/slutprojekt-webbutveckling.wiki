@@ -1,3 +1,17 @@
+# 2018-05-04
+
+## Vad har jag gjort?
+
+* Jag har jobbat med min layout-sida på Stasis som kommer att förenkla koden till min sida. Jag har lagt in grunden till min sida och har även gjort lite styling i CSS.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Eftersom att jag inte har jobbat med Stasis så mycket så är det lite krångligt nu i början, men nu känner jag mig säkrare än innan. 
+
+## Vad ska du göra nästa gång?
+
+* Nästa gång ska jag göra klart det sista på min layout och börja jobba med de resterande sidorna.
+
 # 2018-27-04
 
 ## Vad har jag gjort?
