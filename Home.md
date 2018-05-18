@@ -2,7 +2,7 @@
 
 ## Vad har jag gjort?
 
-* Jag har fortsatt med styla min sida och göra lite detaljer. Detta är sista lektionen och jag fokuserade mest på att ändra saker som jag inte tyckte om med min sida. 
+* Jag har fortsatt med att styla min sida och göra lite detaljer. Detta är sista lektionen och jag fokuserade mest på att ändra saker som jag inte tyckte om med min sida. 
 
 ## Vad har du lärt dig/vad var svårt?
 
