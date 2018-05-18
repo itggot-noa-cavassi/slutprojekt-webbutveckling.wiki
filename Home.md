@@ -1,3 +1,21 @@
+# 2018-05-18
+
+## Vad har jag gjort?
+
+* Jag har fortsatt med styla min sida och göra lite detaljer. Detta är sista lektionen och jag fokuserade mest på att ändra saker som jag inte tyckte om med min sida. 
+
+## Vad har du lärt dig/vad var svårt?
+
+* Idag försökte jag redigera lite videor och försöka få till en bra GIF till min sida som jag lyckades halvt med. Jag lärde mig lite mer om video-redigering och Photoshop. 
+
+## Vad ska du göra nästa gång?
+
+* Nästa gång ska arbetet vara klart och därför ska jag göra klart de sista detaljerna innan dess. 
+
+# 2018-05-11
+
+* Ledig
+
 # 2018-05-04
 
 ## Vad har jag gjort?
